@@ -32,6 +32,7 @@ jobs:
           PAIRS=(
             "avatars:operator/avatars"
             "skills:operator/skills"
+            "equip/type:operator/equip/type"
           )
 
           # 1) Source repo's default branch (main vs master)
