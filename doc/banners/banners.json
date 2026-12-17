@@ -1,10 +1,10 @@
 {
   "special": {
     "type": "Special",
-    "banner": "Rage of the Many",
-    "global_start": "2026-09-16",
-    "wiki_file": "EN Rage of the Many banner.png",
-    "source": "https://arknights.wiki.gg/images/EN_Rage_of_the_Many_banner.png?86db7d",
+    "banner": "Deterministic Chaos",
+    "global_start": "2026-12-17",
+    "wiki_file": "EN Deterministic Chaos banner.png",
+    "source": "https://arknights.wiki.gg/images/EN_Deterministic_Chaos_banner.png?3b4a1f",
     "width": 1200,
     "height": 655
   },
@@ -82,10 +82,10 @@
   },
   "kernel": {
     "type": "Kernel",
-    "banner": "Kernel 66",
-    "global_start": "2026-12-01",
-    "wiki_file": "EN Kernel 66 banner.png",
-    "source": "https://arknights.wiki.gg/images/EN_Kernel_66_banner.png?89c7d6",
+    "banner": "Kernel 67",
+    "global_start": "2026-12-15",
+    "wiki_file": "EN Kernel 67 banner.png",
+    "source": "https://arknights.wiki.gg/images/EN_Kernel_67_banner.png?a1cefd",
     "width": 1200,
     "height": 655
   },
